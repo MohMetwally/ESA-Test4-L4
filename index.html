@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ESA Test 4 · Units 1–8</title>
-<meta name="description" content="Cutting Edge Pre-intermediate · ESA Test 4, Units 1–8: Vocabulary, Grammar, Reading (40 questions)">
+<meta name="description" content="Cutting Edge Pre-intermediate · ESA Test 4, Units 1–8: Vocabulary, Grammar, Reading (50 questions)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
 <style>
@@ -85,7 +85,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center}
     <div class="card">
       <div class="head"><img src="img/quiz.webp" width="300" height="200" alt=""><div>
         <h1>ESA Test 4</h1>
-        <p class="sub">Cutting Edge Pre-intermediate · Units 1–8 · 40 questions: Vocabulary (20), Grammar (10), Reading (10)</p></div></div>
+        <p class="sub">Cutting Edge Pre-intermediate · Units 1–8 · 50 questions: Vocabulary (25), Grammar (15), Reading (10)</p></div></div>
       <div class="who">
         <label for="nm">Name:</label>
         <input id="nm" type="text" placeholder="e.g. Ahmed Ali" maxlength="40" autocomplete="name">
@@ -160,52 +160,62 @@ const T2 = {title:"Text 2 – A trip to AlUla", text:[
  "'I've visited a lot of places in Saudi Arabia,' says Sara, 'but I've never seen anything like AlUla. Next time I'd like to go in winter, because it was quite hot in the afternoons. And I'm going to take a better camera!'"]};
 
 /* Each question: [part, stem, [options a–d], index of correct option, short reason]
-   A = Vocabulary (20), B = Grammar (10), C1/C2 = Reading (5 + 5). Units 1–8, from easier to harder. */
+   A = Vocabulary (25), B = Grammar (15), C1/C2 = Reading (5 + 5). Units 1–8, from easier to harder. */
 const Q = [
-["A", "We usually listen to the ___ when we're in the car.", ["internet", "TV", "instrument", "radio"], 3, "listen to the radio = نسمع الراديو."],
+["A", "We usually listen to the ___ when we're in the car.", ["internet", "radio", "TV", "instrument"], 1, "listen to the radio = نسمع الراديو."],
 ["A", "Don't forget your ___. You always take such great photos.", ["camera", "towel", "passport", "swimsuit"], 0, "camera = كاميرا، نصوّر فيها."],
-["A", "Dan works as a ___ at the local hospital.", ["doctor", "translator", "taxi driver", "plumber"], 0, "doctor = دكتور، يشتغل في المستشفى."],
-["A", "The sand on the ___ is golden.", ["forest", "beach", "valley", "hill"], 1, "beach = شاطئ، فيه رمل جنب البحر."],
-["A", "I've got a stiff ___, so I can't turn my head easily.", ["neck", "toe", "ear", "nose"], 0, "neck = الرقبة، ولو تعبانة ما تقدر تلف راسك."],
-["A", "Paul came home ___ 11 o'clock.", ["on", "in", "at", "last"], 2, "مع الساعة نستخدم at."],
-["A", "I always read Julia's ___ because she writes really well.", ["hit", "website", "search engine", "blog"], 3, "blog = مدونة، نقرأ اللي يكتبه الشخص."],
-["A", "It's always ___ at home when the children are out.", ["noisy", "spicy", "freezing", "peaceful"], 3, "peaceful = هادي. لما الأطفال برا البيت يصير هادي."],
+["A", "Dan works as a ___ at the local hospital.", ["translator", "doctor", "taxi driver", "plumber"], 1, "doctor = دكتور، يشتغل في المستشفى."],
+["A", "The sand on the ___ is golden.", ["forest", "valley", "beach", "hill"], 2, "beach = شاطئ، فيه رمل جنب البحر."],
+["A", "Riyadh is the ___ of Saudi Arabia. The government is there.", ["home town", "continent", "climate", "capital city"], 3, "capital city = العاصمة."],
+["A", "I've got a stiff ___, so I can't turn my head easily.", ["toe", "neck", "ear", "nose"], 1, "neck = الرقبة، ولو تعبانة ما تقدر تلف راسك."],
+["A", "Paul came home ___ 11 o'clock.", ["at", "on", "in", "last"], 0, "مع الساعة نستخدم at."],
+["A", "I always read Julia's ___ because she writes really well.", ["hit", "website", "blog", "search engine"], 2, "blog = مدونة، نقرأ اللي يكتبه الشخص."],
+["A", "Paul has a ___ of a bird on his arm.", ["tattoo", "piercing", "beard", "moustache"], 0, "tattoo = وشم، رسمة على الجلد."],
+["A", "It's always ___ at home when the children are out.", ["noisy", "spicy", "peaceful", "freezing"], 2, "peaceful = هادي. لما الأطفال برا البيت يصير هادي."],
+["A", "Lucy goes to evening ___ because she enjoys learning new things.", ["classes", "games", "radio", "instruments"], 0, "evening classes = دروس مسائية."],
 ["A", "What ___ do you need to play golf?", ["racket", "equipment", "champion", "score"], 1, "equipment = الأدوات والعدّة اللي تحتاجها للعبة."],
 ["A", "I always get ___ before big exams. I can't sleep or eat.", ["bored", "relaxed", "embarrassed", "stressed"], 3, "stressed = متوتر ومضغوط."],
 ["A", "I always wear ___ when I go skiing because the snow is so bright.", ["sunglasses", "sun cream", "a swimsuit", "a towel"], 0, "sunglasses = نظارة شمسية، تحمي عيونك من الضوء القوي."],
-["A", "You have to stop when the traffic ___ are red.", ["lights", "lanes", "bins", "zones"], 0, "traffic lights = إشارة المرور."],
-["A", "Mum often shouts at us when she's ___.", ["bored", "relaxed", "surprised", "angry"], 3, "angry = معصّب، والمعصّب يصارخ."],
+["A", "You have to stop when the traffic ___ are red.", ["lanes", "bins", "lights", "zones"], 2, "traffic lights = إشارة المرور."],
+["A", "Mum often shouts at us when she's ___.", ["angry", "bored", "relaxed", "surprised"], 0, "angry = معصّب، والمعصّب يصارخ."],
+["A", "I don't want to work for a company anymore, so I'm going to ___ my own business.", ["become", "earn", "buy", "start"], 3, "start your own business = تفتح مشروعك الخاص."],
 ["A", "Andrew started losing his hair when he was 30, and now he's completely ___.", ["clean-shaven", "dyed", "bald", "slim"], 2, "bald = أصلع، ما عنده شعر."],
-["A", "Peter ___ round the world after he finished his university degree.", ["got", "became", "went", "had"], 2, "go round the world = يلف العالم."],
-["A", "The atmosphere in our local Italian restaurant is really ___.", ["spicy", "friendly", "freezing", "tasty"], 1, "friendly atmosphere = جو ودود. spicy و tasty للأكل، مو للجو."],
-["A", "Our flight was so ___ that we had to spend five hours at the airport.", ["crowded", "comfortable", "delayed", "peaceful"], 2, "delayed = متأخرة، عشان كذا انتظروا في المطار."],
-["A", "No one lives on the ___ off the coast.", ["valley", "desert", "island", "beach"], 2, "island = جزيرة. off the coast يعني في البحر قريب من الساحل."],
-["A", "Our neighbour is a ___, so we always call him when we have problems with our water.", ["translator", "plumber", "nanny", "accountant"], 1, "plumber = سبّاك، يصلح مواسير المويه."],
-["A", "It's the custom to buy ___ for people on their name day.", ["relatives", "flowers", "work", "a day off"], 1, "buy flowers = يشتري ورد، هدية في المناسبات."],
-["B", "___ enjoys playing football? – My brother does.", ["What", "Where", "Who", "When"], 2, "Who نسأل فيها عن شخص (مين؟)."],
+["A", "Peter ___ round the world after he finished his university degree.", ["got", "became", "had", "went"], 3, "go round the world = يلف العالم."],
+["A", "The atmosphere in our local Italian restaurant is really ___.", ["friendly", "spicy", "freezing", "tasty"], 0, "friendly atmosphere = جو ودود. spicy و tasty للأكل، مو للجو."],
+["A", "Our flight was so ___ that we had to spend five hours at the airport.", ["crowded", "delayed", "comfortable", "peaceful"], 1, "delayed = متأخرة، عشان كذا انتظروا في المطار."],
+["A", "No one lives on the ___ off the coast.", ["valley", "desert", "beach", "island"], 3, "island = جزيرة. off the coast يعني في البحر قريب من الساحل."],
+["A", "Someone who keeps and checks financial accounts:", ["account", "accountant", "banker", "judge"], 1, "accountant = محاسب."],
+["A", "Our neighbour is a ___, so we always call him when we have problems with our water.", ["translator", "nanny", "plumber", "accountant"], 2, "plumber = سبّاك، يصلح مواسير المويه."],
+["A", "It's the custom to buy ___ for people on their name day.", ["relatives", "work", "a day off", "flowers"], 3, "buy flowers = يشتري ورد، هدية في المناسبات."],
+["B", "___ does the ticket cost?", ["How many", "How long", "What time", "How much"], 3, "How much للسعر: بكم؟"],
+["B", "___ enjoys playing football? – My brother does.", ["What", "Who", "Where", "When"], 1, "Who نسأل فيها عن شخص (مين؟)."],
+["B", "Was she late? – No, she ___.", ["didn't", "weren't", "wasn't", "isn't"], 2, "الجواب القصير يكرر نفس الفعل: Was…? ← No, she wasn't."],
 ["B", "Who ___ you to play the piano?", ["taught", "teached", "did teach", "teach"], 0, "teach ← taught (فعل شاذ). ولما Who هي الفاعل ما نستخدم did."],
-["B", "This is the ___ haircut I've ever had.", ["better", "best", "goodest", "most good"], 1, "good → better → the best. ومع I've ever نستخدم صيغة التفضيل."],
-["B", "It isn't necessary to have special qualifications. = You ___ have special qualifications for this job.", ["can't", "shouldn't", "have to", "don't have to"], 3, "isn't necessary = don't have to (مو لازم)."],
+["B", "This is the ___ haircut I've ever had.", ["better", "goodest", "most good", "best"], 3, "good → better → the best. ومع I've ever نستخدم صيغة التفضيل."],
+["B", "It isn't necessary to have special qualifications. = You ___ have special qualifications for this job.", ["can't", "shouldn't", "don't have to", "have to"], 2, "isn't necessary = don't have to (مو لازم)."],
 ["B", "Don't worry. I ___ book the holiday as soon as I can.", ["'m", "'ll", "have", "do"], 1, "وعد أو قرار للمستقبل: I'll (I will) + V1."],
+["B", "Do I have to pay now? – No, you ___. You can pay later.", ["don't have to", "can't", "shouldn't", "have to"], 0, "لأنه مو لازم."],
 ["B", "Louise and Tom ___ married soon. They've booked a hotel for the wedding.", ["get", "is getting", "are getting", "getting"], 2, "شي مرتّب له في المستقبل → Present continuous: are getting."],
 ["B", "I'd love to go to ___ Brazil one day.", ["— (no article)", "the", "a", "an"], 0, "أسماء الدول ما ناخذ معها أداة: Brazil."],
+["B", "Where ___ Rita for lunch tomorrow?", ["do you meet", "you are meeting", "are you meeting", "are you meet"], 2, "السؤال: are + you + ing."],
 ["B", "Dan ___ anything for 24 hours, so he's really hungry.", ["didn't eat", "hasn't eaten", "doesn't eat", "hasn't ate"], 1, "for 24 hours لين الحين → Present perfect: hasn't + eaten."],
-["B", "You're late! The film started ten minutes ___.", ["ago", "yet", "already", "just"], 0, "ago بعد المدة مع Past simple: ten minutes ago."],
-["B", "There isn't ___ time to see everything, unfortunately.", ["many", "a few", "too many", "enough"], 3, "not enough = ما يكفي. time غير معدود، فما نقول many أو a few."],
+["B", "His hair is very similar ___ mine.", ["as", "from", "than", "to"], 3, "similar to = يشبه / قريب من."],
+["B", "You're late! The film started ten minutes ___.", ["yet", "ago", "already", "just"], 1, "ago بعد المدة مع Past simple: ten minutes ago."],
+["B", "There isn't ___ time to see everything, unfortunately.", ["enough", "many", "a few", "too many"], 0, "not enough = ما يكفي. time غير معدود، فما نقول many أو a few."],
 ["C1", "What is Faisal's job?", ["He's a doctor.", "He's a nurse.", "He's a cook.", "He's a taxi driver."], 1, "“I work as a nurse at a big hospital in Dammam.”"],
-["C1", "What time does his alarm clock usually go off?", ["at 7:00", "at 2:00", "at 5:30", "at 5:00"], 2, "“My alarm clock usually goes off at 5:30”"],
-["C1", "What does Faisal do after work?", ["He goes to the gym or plays football.", "He has a nap.", "He goes to evening classes.", "He visits his relatives."], 0, "“When I finish work, I go to the gym or play football with my friends.”"],
-["C1", "Why was last week very busy for Faisal?", ["He worked every day.", "He moved to a new house.", "He had important exams.", "It was his sister's wedding."], 3, "“Last week was very busy because it was my sister Noura's wedding.”"],
-["C1", "How did Faisal feel the day after the wedding?", ["bored", "tired", "angry", "lonely"], 1, "“I felt really tired the next day.”"],
+["C1", "What time does his alarm clock usually go off?", ["at 5:30", "at 7:00", "at 2:00", "at 5:00"], 0, "“My alarm clock usually goes off at 5:30”"],
+["C1", "What does Faisal do after work?", ["He has a nap.", "He goes to evening classes.", "He goes to the gym or plays football.", "He visits his relatives."], 2, "“When I finish work, I go to the gym or play football with my friends.”"],
+["C1", "Why was last week very busy for Faisal?", ["He worked every day.", "It was his sister's wedding.", "He moved to a new house.", "He had important exams."], 1, "“Last week was very busy because it was my sister Noura's wedding.”"],
+["C1", "How did Faisal feel the day after the wedding?", ["tired", "bored", "angry", "lonely"], 0, "“I felt really tired the next day.”"],
 ["C2", "How did Sara's family travel to AlUla?", ["by car", "by bus", "by train", "by plane"], 3, "“They travelled by plane from Jeddah.”"],
 ["C2", "Why did they arrive late at night?", ["They got lost.", "Their flight was delayed.", "There was a lot of traffic.", "The hotel was far from the airport."], 1, "“it was delayed for two hours, so they arrived late at night.”"],
 ["C2", "Why is the air in AlUla very clean?", ["There isn't much traffic.", "It's near the sea.", "There are a lot of forests.", "It rains a lot."], 0, "“the air is very clean because there isn't much traffic.”"],
 ["C2", "What was Sara's favourite excursion?", ["the old town", "a trip to the beach", "the visit to Hegra", "a walk in the forest"], 2, "“Sara's favourite was the visit to Hegra”"],
-["C2", "When would Sara like to go to AlUla next time?", ["in winter", "in summer", "in spring", "in autumn"], 0, "“Next time I'd like to go in winter, because it was quite hot in the afternoons.”"]
+["C2", "When would Sara like to go to AlUla next time?", ["in summer", "in spring", "in autumn", "in winter"], 3, "“Next time I'd like to go in winter, because it was quite hot in the afternoons.”"]
 ];
 
 const PART_NAME = {A:"Vocabulary", B:"Grammar", C:"Reading"};
-const L = "abcd", KEY = "ce-esa-test4";
+const L = "abcd", KEY = "ce-esa-test4-l4";
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
